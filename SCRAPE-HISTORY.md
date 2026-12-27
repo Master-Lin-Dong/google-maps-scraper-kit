@@ -41,7 +41,7 @@ A log of all mosque scraping runs performed with the Google Maps Scraper Kit.
 - **Grid:** 5x5 (25 tiles)
 - **Options:** --no-email --no-socials --full
 - **Fields:** title, address, latitude, longitude, place_id, timezone, descriptions
-- **Results:** _(in progress)_
+- **Results:** 1,454 unique mosques
 - **Output:** `giza-mosques-ar.csv`
 
 ### English Run
@@ -50,7 +50,7 @@ A log of all mosque scraping runs performed with the Google Maps Scraper Kit.
 - **Grid:** 5x5 (25 tiles)
 - **Options:** --no-email --no-socials --full
 - **Fields:** title, address, latitude, longitude, place_id, timezone, descriptions
-- **Results:** _(pending — starts after Arabic run)_
+- **Results:** 1,141 unique mosques
 - **Output:** `giza-mosques-en.csv`
 
 ---
